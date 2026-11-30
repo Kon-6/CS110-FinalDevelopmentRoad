@@ -31,9 +31,34 @@
     "supportMode": "closed",
     "role": "Developer",
     "board": {
-      "nodes": [],
+      "nodes": [
+        {
+          "id": "2e356e77-ba24-4941-908d-a22e3f23aa22",
+          "kind": "box",
+          "x": 387.21776270604414,
+          "y": 5.874613667582537,
+          "w": 154.7958877060438,
+          "h": 65.7524896978021,
+          "text": "Goal: Finish a playable restaurant horror game",
+          "owner": "",
+          "due": "",
+          "description": ""
+        }
+      ],
       "edges": [],
-      "strokes": []
+      "strokes": [
+        {
+          "id": "d4679c21-e315-44af-8bca-368399cbba4f",
+          "color": "#25535e",
+          "width": 5,
+          "points": [
+            [
+              62.956086881868146,
+              61.41612293956052
+            ]
+          ]
+        }
+      ]
     },
     "huddle": {
       "stage": 1,
