@@ -147,10 +147,10 @@
     "evidence": {},
     "dailyDraft": {
       "meeting": "CS110-2026-11-19",
-      "worked": "",
-      "next": "",
-      "blocker": "I am still deciding which requirements to choose because I want to earn as many points as possible while making sure I can finish everything before the deadline.",
-      "evidence": "CS110 Final Development Road — Assemble stage, project requirements and planning."
+      "worked": "I worked on the note interaction in my Unity horror game, Clocked Out. I tested it and confirmed that pressing E opens the note and Escape closes it. I also added my Unity project files to my CS110 GitHub repository and pushed the commit.",
+      "next": "I will open the GitHub-connected copy of Clocked Out in Unity Hub and test the note interaction again to make sure that copy works.",
+      "blocker": "I have not verified that the GitHub-connected copy runs correctly yet. I am keeping my original project until I finish that test.",
+      "evidence": "GitHub: https://github.com/Kon-6/CS110-FinalDevelopmentRoad  Folder: ClockedOut Commit: Add ClockedOut Project"
     },
     "requirements": [
       {
@@ -288,6 +288,40 @@
         "blocker": "I am still deciding which requirements to choose because I want to earn as many points as possible while making sure I can finish everything before the deadline.",
         "evidence": "CS110 Final Development Road — Assemble stage, project requirements and planning.",
         "tasks": []
+      },
+      {
+        "date": "2026-11-19",
+        "revision": 2,
+        "worked": "I worked on the note interaction in my Unity horror game, Clocked Out. I tested it and confirmed that pressing E opens the note and Escape closes it. I also added my Unity project files to my CS110 GitHub repository and pushed the commit.",
+        "next": "I will open the GitHub-connected copy of Clocked Out in Unity Hub and test the note interaction again to make sure that copy works.",
+        "blocker": "I have not verified that the GitHub-connected copy runs correctly yet. I am keeping my original project until I finish that test.",
+        "evidence": "GitHub: https://github.com/Kon-6/CS110-FinalDevelopmentRoad  Folder: ClockedOut Commit: Add ClockedOut Project",
+        "tasks": [
+          {
+            "title": "Build:Player movement, interactions, scares, save system, escape",
+            "due": "2026-12-08T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+            "due": "2026-12-14T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+            "due": "2026-12-17T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Confirm approved public-release platform for Clocked Out",
+            "due": "2026-12-01T23:00",
+            "done": false,
+            "result": ""
+          }
+        ]
       }
     ]
   },
