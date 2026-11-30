@@ -4,7 +4,7 @@
   "course": "CS110",
   "name": "Kevin Contreras",
   "work": {
-    "project": "",
+    "project": "Clocked Out",
     "path": "explore",
     "selected": [],
     "engine": "Unity / C#",
@@ -71,7 +71,7 @@
   "team": {
     "name": "VideoGameDesign",
     "mode": "solo",
-    "project": "",
+    "project": "Clocked Out",
     "projectRepo": "",
     "members": [
       {
