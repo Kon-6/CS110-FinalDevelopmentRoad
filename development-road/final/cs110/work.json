@@ -147,8 +147,8 @@
     "evidence": {},
     "dailyDraft": {
       "meeting": "CS110-2026-11-19",
-      "worked": "Today, I reviewed the different requirements for my CS110 final project, including the Core, Features, Quality, Advanced, and Release sections. I compared the point values and estimated hours to figure out which requirements I can realistically complete. I also continued planning a possible horror game using Unity and C#.",
-      "next": "My next step is to finalize my game idea and choose the project requirements I want to complete. After that, I will create a development plan and start building my game in Unity.",
+      "worked": "",
+      "next": "",
       "blocker": "I am still deciding which requirements to choose because I want to earn as many points as possible while making sure I can finish everything before the deadline.",
       "evidence": "CS110 Final Development Road — Assemble stage, project requirements and planning."
     },
