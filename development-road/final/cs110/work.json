@@ -8,16 +8,19 @@
     "projectDescription": "I will create Clocked Out, a first-person horror exploration and puzzle game in Unity. The game is for players who enjoy suspense and mystery. The player is a restaurant employee finishing a closing shift when strange things begin happening. The smallest working version will let the player explore a small restaurant, interact with objects, find a key, and unlock the exit to win. I will demonstrate and test player movement, object interactions, the key and locked-door puzzle, and the win condition.",
     "path": "explore",
     "selected": [
-      "modular",
-      "tests",
       "save",
-      "secure",
-      "release",
-      "sales",
-      "external",
-      "defense",
+      "branch",
+      "settings",
+      "inventory",
+      "dialogue",
+      "access",
+      "modular",
       "profile",
-      "pipeline"
+      "tests",
+      "external",
+      "secure",
+      "defense",
+      "search"
     ],
     "engine": "Unity / C#",
     "environmentTest": true,
@@ -58,52 +61,46 @@
         "evidence": "Working source and build (60); authored program logic (35); meaningful tests (20); run guide and evidence map (20); individual explanation (15)."
       },
       {
-        "id": "modular",
-        "code": "R09",
-        "title": "Modular architecture",
-        "evidence": "Show a module/class diagram, clear responsibilities and a change made without rewriting unrelated systems."
-      },
-      {
-        "id": "tests",
-        "code": "R10",
-        "title": "Automated regression tests",
-        "evidence": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects."
-      },
-      {
         "id": "save",
         "code": "R02",
         "title": "Save and restore progress",
         "evidence": "Save meaningful state; close and reopen the program; demonstrate correct restoration and invalid-file handling."
       },
       {
-        "id": "secure",
-        "code": "R11",
-        "title": "Secure input and data handling",
-        "evidence": "Document threats relevant to the project and test validation, safe error handling and protection of private data."
+        "id": "branch",
+        "code": "R03",
+        "title": "Branching story or mission state",
+        "evidence": "Demonstrate at least two meaningful outcomes, their conditions and a state-transition test."
       },
       {
-        "id": "release",
-        "code": "R19",
-        "title": "Public release on an approved platform",
-        "evidence": "Publish an accessible working build, versioned release notes and installation/run instructions on Steam or an approved equivalent. Platform acceptance alone earns no points."
+        "id": "settings",
+        "code": "R04",
+        "title": "Settings that persist",
+        "evidence": "Provide useful settings, validate changes, save them and demonstrate restoration. This must extend beyond the same progress data."
       },
       {
-        "id": "sales",
-        "code": "R20",
-        "title": "Front-facing HTML product page",
-        "evidence": "Create an original responsive product page with screenshots, accurate features, credits, accessibility and a working release/download link."
+        "id": "inventory",
+        "code": "R05",
+        "title": "Inventory or structured collection",
+        "evidence": "Add, remove and inspect structured items. Test limits and invalid actions."
       },
       {
-        "id": "external",
-        "code": "R13",
-        "title": "External playtest and revision",
-        "evidence": "Use consented feedback from at least three testers; document problems, fixes and retest evidence."
+        "id": "dialogue",
+        "code": "R06",
+        "title": "Reusable dialogue or interaction system",
+        "evidence": "Use data-driven interactions in more than one situation; show how new content can be added."
       },
       {
-        "id": "defense",
-        "code": "R14",
-        "title": "Architecture defense and maintenance guide",
-        "evidence": "Individually explain unfamiliar code sections, trace data flow and make a small requested change."
+        "id": "access",
+        "code": "R08",
+        "title": "Accessible controls and interface",
+        "evidence": "Demonstrate keyboard access, readable contrast, clear feedback and one user-tested accessibility improvement."
+      },
+      {
+        "id": "modular",
+        "code": "R09",
+        "title": "Modular architecture",
+        "evidence": "Show a module/class diagram, clear responsibilities and a change made without rewriting unrelated systems."
       },
       {
         "id": "profile",
@@ -112,10 +109,34 @@
         "evidence": "Record a repeatable baseline, identify a measured bottleneck, improve it and compare results."
       },
       {
-        "id": "pipeline",
-        "code": "R22",
-        "title": "Repeatable build and release pipeline",
-        "evidence": "Demonstrate a reproducible build, checks, artifact/version naming and rollback or recovery notes."
+        "id": "tests",
+        "code": "R10",
+        "title": "Automated regression tests",
+        "evidence": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects."
+      },
+      {
+        "id": "external",
+        "code": "R13",
+        "title": "External playtest and revision",
+        "evidence": "Use consented feedback from at least three testers; document problems, fixes and retest evidence."
+      },
+      {
+        "id": "secure",
+        "code": "R11",
+        "title": "Secure input and data handling",
+        "evidence": "Document threats relevant to the project and test validation, safe error handling and protection of private data."
+      },
+      {
+        "id": "defense",
+        "code": "R14",
+        "title": "Architecture defense and maintenance guide",
+        "evidence": "Individually explain unfamiliar code sections, trace data flow and make a small requested change."
+      },
+      {
+        "id": "search",
+        "code": "R07",
+        "title": "Search, sort and filter",
+        "evidence": "Demonstrate useful search/filter combinations and empty/error states over a real collection."
       }
     ],
     "tasks": [],
