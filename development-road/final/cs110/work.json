@@ -25,7 +25,7 @@
     "ai": "ChatGPT",
     "aiVerify": "I will check ChatGPT's output by reviewing the code, testing it in Unity, and making sure everything works correctly. If I find errors, I will fix them and test again. I will also compare the suggestions with reliable sources to make sure the information is accurate.",
     "notes": "I have experience using Unity and C# to create a simple 3D game. I also have experience using GitHub to save and manage my projects. I understand some basic programming concepts, but I am still improving my ability to write code independently. I can help develop game features, test the project, fix errors, and document my progress. I want to learn more about C# scripting, debugging, and creating more advanced game mechanics.",
-    "plan": "",
+    "plan": "I chose Unity and C# because I have used them before and want to improve my game-development skills. I decided to use one restaurant level so I can focus on making the game work and feel scary. I will build the basic gameplay first, test it, fix problems, and then add the save system and other requirements from my final plan. I will keep my source code and evidence in GitHub.",
     "availability": "",
     "service": "",
     "supportMode": "closed",
@@ -33,19 +33,84 @@
     "board": {
       "nodes": [
         {
-          "id": "2e356e77-ba24-4941-908d-a22e3f23aa22",
+          "id": "8e0639e2-a44d-403f-bd9f-72dd126a4a45",
           "kind": "box",
-          "x": 387.21776270604414,
-          "y": 5.874613667582537,
-          "w": 154.7958877060438,
-          "h": 65.7524896978021,
-          "text": "Goal: Finish a playable restaurant horror game",
+          "x": 8.012963598901138,
+          "y": 170.9765625,
+          "w": 150,
+          "h": 70,
+          "text": "Goal: Playable horror game",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "8ab5a8a9-19b8-4eb5-ae35-7ff52c2064c7",
+          "kind": "box",
+          "x": 210,
+          "y": 170.1341432005495,
+          "w": 150,
+          "h": 70,
+          "text": "Inputs: Unity, C# scripts, restaurant assets, audio",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "4133f6cd-246e-499c-8fd3-43e7d2ec1591",
+          "kind": "box",
+          "x": 400,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Build:Player movement, interactions, scares, save system, escape",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "33986e82-2dfc-40f5-b86e-560731150af2",
+          "kind": "box",
+          "x": 590,
+          "y": 169.84439388736268,
+          "w": 150,
+          "h": 70,
+          "text": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "b116873d-5f2a-4c35-b3b7-f210a7d7f168",
+          "kind": "box",
+          "x": 780,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Deliver:Source, approved public build, HTML page, release notes, evidence",
           "owner": "",
           "due": "",
           "description": ""
         }
       ],
-      "edges": [],
+      "edges": [
+        {
+          "from": "8e0639e2-a44d-403f-bd9f-72dd126a4a45",
+          "to": "8ab5a8a9-19b8-4eb5-ae35-7ff52c2064c7"
+        },
+        {
+          "from": "8ab5a8a9-19b8-4eb5-ae35-7ff52c2064c7",
+          "to": "4133f6cd-246e-499c-8fd3-43e7d2ec1591"
+        },
+        {
+          "from": "4133f6cd-246e-499c-8fd3-43e7d2ec1591",
+          "to": "33986e82-2dfc-40f5-b86e-560731150af2"
+        },
+        {
+          "from": "33986e82-2dfc-40f5-b86e-560731150af2",
+          "to": "b116873d-5f2a-4c35-b3b7-f210a7d7f168"
+        }
+      ],
       "strokes": [
         {
           "id": "d4679c21-e315-44af-8bca-368399cbba4f",
@@ -58,14 +123,26 @@
             ]
           ]
         }
+      ],
+      "tabs": [
+        {
+          "id": "86abbc22-efc7-4651-a52e-962554a9c34e",
+          "name": "Board 2",
+          "color": "#f2c66f",
+          "board": {
+            "nodes": [],
+            "edges": [],
+            "strokes": []
+          }
+        }
       ]
     },
     "huddle": {
-      "stage": 1,
+      "stage": 2,
       "returned": true,
-      "goal": "",
-      "personal": "",
-      "questions": ""
+      "goal": "I will create a working first-person horror scene in Unity called Clocked Out. The player will explore a restaurant after closing, interact with objects, experience scripted scares, and find a way to escape. The smallest working version will have one playable level with a clear ending.",
+      "personal": "I am working solo, so I will be responsible for designing, building, testing, and documenting the game. I understand the pipeline as setting a goal, gathering the code and assets, building a working feature, testing the actual result against what I expected, and fixing it before delivery. I will keep records of my changes and be prepared to explain how my C# scripts work.",
+      "questions": "I need to confirm which public-release platform my instructor approves. My biggest risk is finishing all the selected requirements by the deadline. I will test whether the player can complete the game, whether progress saves and restores correctly, and how the game handles invalid save data. I will also run automated tests, measure performance, collect feedback from at least three consenting playtesters, fix problems, and retest the published build and links."
     },
     "evidence": {},
     "dailyDraft": {
@@ -143,7 +220,56 @@
         "evidence": "Demonstrate a reproducible build, checks, artifact/version naming and rollback or recovery notes."
       }
     ],
-    "tasks": [],
+    "tasks": [
+      {
+        "id": "node-4133f6cd-246e-499c-8fd3-43e7d2ec1591",
+        "title": "Build:Player movement, interactions, scares, save system, escape",
+        "owner": "Kevin Contreras",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "",
+        "nodeId": "4133f6cd-246e-499c-8fd3-43e7d2ec1591",
+        "dependsOn": []
+      },
+      {
+        "id": "node-33986e82-2dfc-40f5-b86e-560731150af2",
+        "title": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+        "owner": "Kevin Contreras",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "",
+        "nodeId": "33986e82-2dfc-40f5-b86e-560731150af2",
+        "dependsOn": [
+          "node-4133f6cd-246e-499c-8fd3-43e7d2ec1591"
+        ]
+      },
+      {
+        "id": "node-b116873d-5f2a-4c35-b3b7-f210a7d7f168",
+        "title": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+        "owner": "Kevin Contreras",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "",
+        "nodeId": "b116873d-5f2a-4c35-b3b7-f210a7d7f168",
+        "dependsOn": [
+          "node-33986e82-2dfc-40f5-b86e-560731150af2"
+        ]
+      },
+      {
+        "id": "b8ec88e0-8df6-494a-828d-9bd0bf6aedcc",
+        "title": "",
+        "owner": "Kevin Contreras",
+        "due": "",
+        "done": false,
+        "result": "",
+        "description": "",
+        "nodeId": "",
+        "dependsOn": []
+      }
+    ],
     "dailyNotes": [
       {
         "date": "2026-11-17",
