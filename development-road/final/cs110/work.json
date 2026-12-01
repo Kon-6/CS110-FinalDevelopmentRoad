@@ -146,11 +146,11 @@
     },
     "evidence": {},
     "dailyDraft": {
-      "meeting": "CS110-2026-11-19",
-      "worked": "I worked on the note interaction in my Unity horror game, Clocked Out. I tested it and confirmed that pressing E opens the note and Escape closes it. I also added my Unity project files to my CS110 GitHub repository and pushed the commit.",
-      "next": "I will open the GitHub-connected copy of Clocked Out in Unity Hub and test the note interaction again to make sure that copy works.",
-      "blocker": "I have not verified that the GitHub-connected copy runs correctly yet. I am keeping my original project until I finish that test.",
-      "evidence": "GitHub: https://github.com/Kon-6/CS110-FinalDevelopmentRoad  Folder: ClockedOut Commit: Add ClockedOut Project"
+      "meeting": "CS110-2026-12-01",
+      "worked": "Today I continued developing my Unity game, Clocked Out. I added a collectible key, a locked exit door, an escape screen, and a restart system that lets the player press R to restart the game after escaping. I also tested the interactions, fixed problems with the UI and restart system, and committed my progress to GitHub.",
+      "next": "",
+      "blocker": "",
+      "evidence": ""
     },
     "requirements": [
       {
