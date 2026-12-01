@@ -4,39 +4,153 @@
   "course": "CS110",
   "name": "Kevin Contreras",
   "work": {
-    "project": "",
+    "project": "Clocked Out",
+    "projectDescription": "I will create Clocked Out, a first-person horror exploration and puzzle game in Unity. The game is for players who enjoy suspense and mystery. The player is a restaurant employee finishing a closing shift when strange things begin happening. The smallest working version will let the player explore a small restaurant, interact with objects, find a key, and unlock the exit to win. I will demonstrate and test player movement, object interactions, the key and locked-door puzzle, and the win condition.",
     "path": "explore",
-    "selected": [],
+    "selected": [
+      "modular",
+      "tests",
+      "save",
+      "secure",
+      "release",
+      "sales",
+      "external",
+      "defense",
+      "profile",
+      "pipeline"
+    ],
     "engine": "Unity / C#",
     "environmentTest": true,
     "gitEvidence": "I connected my personal GitHub Repository and verified that my commits appear on GitHub. I confirmed that my Development Road checkpoint was committed and that pull request #1 from the final-road-backups branch was successfully merged into the main branch. I opened the commit history on GitHub and verified all 3 commits were visible.",
     "ai": "ChatGPT",
     "aiVerify": "I will check ChatGPT's output by reviewing the code, testing it in Unity, and making sure everything works correctly. If I find errors, I will fix them and test again. I will also compare the suggestions with reliable sources to make sure the information is accurate.",
     "notes": "I have experience using Unity and C# to create a simple 3D game. I also have experience using GitHub to save and manage my projects. I understand some basic programming concepts, but I am still improving my ability to write code independently. I can help develop game features, test the project, fix errors, and document my progress. I want to learn more about C# scripting, debugging, and creating more advanced game mechanics.",
-    "plan": "",
+    "plan": "I chose Unity and C# because I have used them before and want to improve my game-development skills. I decided to use one restaurant level so I can focus on making the game work and feel scary. I will build the basic gameplay first, test it, fix problems, and then add the save system and other requirements from my final plan. I will keep my source code and evidence in GitHub.",
     "availability": "",
     "service": "",
     "supportMode": "closed",
     "role": "Developer",
     "board": {
-      "nodes": [],
-      "edges": [],
-      "strokes": []
+      "nodes": [
+        {
+          "id": "8e0639e2-a44d-403f-bd9f-72dd126a4a45",
+          "kind": "box",
+          "x": 8.012963598901138,
+          "y": 170.9765625,
+          "w": 150,
+          "h": 70,
+          "text": "Goal: Playable horror game",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "8ab5a8a9-19b8-4eb5-ae35-7ff52c2064c7",
+          "kind": "box",
+          "x": 210,
+          "y": 170.1341432005495,
+          "w": 150,
+          "h": 70,
+          "text": "Inputs: Unity, C# scripts, restaurant assets, audio",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "4133f6cd-246e-499c-8fd3-43e7d2ec1591",
+          "kind": "box",
+          "x": 400,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Build:Player movement, interactions, scares, save system, escape",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "33986e82-2dfc-40f5-b86e-560731150af2",
+          "kind": "box",
+          "x": 590,
+          "y": 169.84439388736268,
+          "w": 150,
+          "h": 70,
+          "text": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "b116873d-5f2a-4c35-b3b7-f210a7d7f168",
+          "kind": "box",
+          "x": 780,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+          "owner": "",
+          "due": "",
+          "description": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "8e0639e2-a44d-403f-bd9f-72dd126a4a45",
+          "to": "8ab5a8a9-19b8-4eb5-ae35-7ff52c2064c7"
+        },
+        {
+          "from": "8ab5a8a9-19b8-4eb5-ae35-7ff52c2064c7",
+          "to": "4133f6cd-246e-499c-8fd3-43e7d2ec1591"
+        },
+        {
+          "from": "4133f6cd-246e-499c-8fd3-43e7d2ec1591",
+          "to": "33986e82-2dfc-40f5-b86e-560731150af2"
+        },
+        {
+          "from": "33986e82-2dfc-40f5-b86e-560731150af2",
+          "to": "b116873d-5f2a-4c35-b3b7-f210a7d7f168"
+        }
+      ],
+      "strokes": [
+        {
+          "id": "d4679c21-e315-44af-8bca-368399cbba4f",
+          "color": "#25535e",
+          "width": 5,
+          "points": [
+            [
+              62.956086881868146,
+              61.41612293956052
+            ]
+          ]
+        }
+      ],
+      "tabs": [
+        {
+          "id": "86abbc22-efc7-4651-a52e-962554a9c34e",
+          "name": "Board 2",
+          "color": "#f2c66f",
+          "board": {
+            "nodes": [],
+            "edges": [],
+            "strokes": []
+          }
+        }
+      ]
     },
     "huddle": {
-      "stage": 0,
-      "returned": false,
-      "goal": "",
-      "personal": "",
-      "questions": ""
+      "stage": 2,
+      "returned": true,
+      "goal": "I will create a working first-person horror scene in Unity called Clocked Out. The player will explore a restaurant after closing, interact with objects, experience scripted scares, and find a way to escape. The smallest working version will have one playable level with a clear ending.",
+      "personal": "I am working solo, so I will be responsible for designing, building, testing, and documenting the game. I understand the pipeline as setting a goal, gathering the code and assets, building a working feature, testing the actual result against what I expected, and fixing it before delivery. I will keep records of my changes and be prepared to explain how my C# scripts work.",
+      "questions": "I need to confirm which public-release platform my instructor approves. My biggest risk is finishing all the selected requirements by the deadline. I will test whether the player can complete the game, whether progress saves and restores correctly, and how the game handles invalid save data. I will also run automated tests, measure performance, collect feedback from at least three consenting playtesters, fix problems, and retest the published build and links."
     },
     "evidence": {},
     "dailyDraft": {
-      "meeting": "CS110-2026-11-19",
-      "worked": "Today, I reviewed the different requirements for my CS110 final project, including the Core, Features, Quality, Advanced, and Release sections. I compared the point values and estimated hours to figure out which requirements I can realistically complete. I also continued planning a possible horror game using Unity and C#.",
-      "next": "My next step is to finalize my game idea and choose the project requirements I want to complete. After that, I will create a development plan and start building my game in Unity.",
-      "blocker": "I am still deciding which requirements to choose because I want to earn as many points as possible while making sure I can finish everything before the deadline.",
-      "evidence": "CS110 Final Development Road — Assemble stage, project requirements and planning."
+      "meeting": "CS110-2026-12-01",
+      "worked": "Today I continued developing my Unity game, Clocked Out. I added a collectible key, a locked exit door, an escape screen, and a restart system that lets the player press R to restart the game after escaping. I also tested the interactions, fixed problems with the UI and restart system, and committed my progress to GitHub.",
+      "next": "Next I will continue improving the restaurant environment and add more gameplay, visuals, and polish to make the game feel more complete.",
+      "blocker": "I had trouble getting the Restart button to respond to mouse clicks, so I used the R key as a working restart option for now.",
+      "evidence": "GitHub: CS110-FinalDevelopmentRoad — latest Clocked Out development commit."
     },
     "requirements": [
       {
@@ -44,9 +158,118 @@
         "code": "R01",
         "title": "Working project foundation",
         "evidence": "Working source and build (60); authored program logic (35); meaningful tests (20); run guide and evidence map (20); individual explanation (15)."
+      },
+      {
+        "id": "modular",
+        "code": "R09",
+        "title": "Modular architecture",
+        "evidence": "Show a module/class diagram, clear responsibilities and a change made without rewriting unrelated systems."
+      },
+      {
+        "id": "tests",
+        "code": "R10",
+        "title": "Automated regression tests",
+        "evidence": "Run meaningful normal, boundary and failure tests. Show a defect the suite detects."
+      },
+      {
+        "id": "save",
+        "code": "R02",
+        "title": "Save and restore progress",
+        "evidence": "Save meaningful state; close and reopen the program; demonstrate correct restoration and invalid-file handling."
+      },
+      {
+        "id": "secure",
+        "code": "R11",
+        "title": "Secure input and data handling",
+        "evidence": "Document threats relevant to the project and test validation, safe error handling and protection of private data."
+      },
+      {
+        "id": "release",
+        "code": "R19",
+        "title": "Public release on an approved platform",
+        "evidence": "Publish an accessible working build, versioned release notes and installation/run instructions on Steam or an approved equivalent. Platform acceptance alone earns no points."
+      },
+      {
+        "id": "sales",
+        "code": "R20",
+        "title": "Front-facing HTML product page",
+        "evidence": "Create an original responsive product page with screenshots, accurate features, credits, accessibility and a working release/download link."
+      },
+      {
+        "id": "external",
+        "code": "R13",
+        "title": "External playtest and revision",
+        "evidence": "Use consented feedback from at least three testers; document problems, fixes and retest evidence."
+      },
+      {
+        "id": "defense",
+        "code": "R14",
+        "title": "Architecture defense and maintenance guide",
+        "evidence": "Individually explain unfamiliar code sections, trace data flow and make a small requested change."
+      },
+      {
+        "id": "profile",
+        "code": "R12",
+        "title": "Measure and improve performance",
+        "evidence": "Record a repeatable baseline, identify a measured bottleneck, improve it and compare results."
+      },
+      {
+        "id": "pipeline",
+        "code": "R22",
+        "title": "Repeatable build and release pipeline",
+        "evidence": "Demonstrate a reproducible build, checks, artifact/version naming and rollback or recovery notes."
       }
     ],
-    "tasks": [],
+    "tasks": [
+      {
+        "id": "node-4133f6cd-246e-499c-8fd3-43e7d2ec1591",
+        "title": "Build:Player movement, interactions, scares, save system, escape",
+        "owner": "Kevin Contreras",
+        "due": "2026-12-08T23:30",
+        "done": false,
+        "result": "",
+        "description": "A Unity build lets the player move through the restaurant, interact with objects, experience scripted scares, and reach the ending. Progress saves and restores after closing and reopening the game. The code is organized into separate systems, and invalid save data is handled safely.",
+        "nodeId": "4133f6cd-246e-499c-8fd3-43e7d2ec1591",
+        "dependsOn": []
+      },
+      {
+        "id": "node-33986e82-2dfc-40f5-b86e-560731150af2",
+        "title": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+        "owner": "Kevin Contreras",
+        "due": "2026-12-14T23:30",
+        "done": false,
+        "result": "",
+        "description": "I have recorded expected and actual gameplay and save results, run automated normal, boundary, and failure tests that detect a defect, and measured performance before and after an improvement. At least three consenting playtesters have tried the game. I have documented their feedback, fixes, and retest results.",
+        "nodeId": "33986e82-2dfc-40f5-b86e-560731150af2",
+        "dependsOn": [
+          "node-4133f6cd-246e-499c-8fd3-43e7d2ec1591"
+        ]
+      },
+      {
+        "id": "node-b116873d-5f2a-4c35-b3b7-f210a7d7f168",
+        "title": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+        "owner": "Kevin Contreras",
+        "due": "2026-12-17T23:30",
+        "done": false,
+        "result": "",
+        "description": "The game has an accessible working release on an instructor-approved platform, versioned release notes, and run instructions. The responsive HTML product page has accurate screenshots, features, credits, accessibility information, and a working release link. I can reproduce the build, show its checks and version naming, and explain recovery steps. My source, evidence map, architecture diagram, maintenance guide, and individual explanation are ready for submission.",
+        "nodeId": "b116873d-5f2a-4c35-b3b7-f210a7d7f168",
+        "dependsOn": [
+          "node-33986e82-2dfc-40f5-b86e-560731150af2"
+        ]
+      },
+      {
+        "id": "679bee6d-addc-413c-a208-dc6fd7f920f1",
+        "title": "Confirm approved public-release platform for Clocked Out",
+        "owner": "Kevin Contreras",
+        "due": "2026-12-01T23:00",
+        "done": false,
+        "result": "",
+        "description": "I have confirmation from my instructor that the platform is approved for R19. I have checked that I can publish an accessible working game build, release notes, and run instructions there before the deadline.",
+        "nodeId": "",
+        "dependsOn": []
+      }
+    ],
     "dailyNotes": [
       {
         "date": "2026-11-17",
@@ -65,13 +288,81 @@
         "blocker": "I am still deciding which requirements to choose because I want to earn as many points as possible while making sure I can finish everything before the deadline.",
         "evidence": "CS110 Final Development Road — Assemble stage, project requirements and planning.",
         "tasks": []
+      },
+      {
+        "date": "2026-11-19",
+        "revision": 2,
+        "worked": "I worked on the note interaction in my Unity horror game, Clocked Out. I tested it and confirmed that pressing E opens the note and Escape closes it. I also added my Unity project files to my CS110 GitHub repository and pushed the commit.",
+        "next": "I will open the GitHub-connected copy of Clocked Out in Unity Hub and test the note interaction again to make sure that copy works.",
+        "blocker": "I have not verified that the GitHub-connected copy runs correctly yet. I am keeping my original project until I finish that test.",
+        "evidence": "GitHub: https://github.com/Kon-6/CS110-FinalDevelopmentRoad  Folder: ClockedOut Commit: Add ClockedOut Project",
+        "tasks": [
+          {
+            "title": "Build:Player movement, interactions, scares, save system, escape",
+            "due": "2026-12-08T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+            "due": "2026-12-14T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+            "due": "2026-12-17T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Confirm approved public-release platform for Clocked Out",
+            "due": "2026-12-01T23:00",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "revision": 1,
+        "worked": "Today I continued developing my Unity game, Clocked Out. I added a collectible key, a locked exit door, an escape screen, and a restart system that lets the player press R to restart the game after escaping. I also tested the interactions, fixed problems with the UI and restart system, and committed my progress to GitHub.",
+        "next": "Next I will continue improving the restaurant environment and add more gameplay, visuals, and polish to make the game feel more complete.",
+        "blocker": "I had trouble getting the Restart button to respond to mouse clicks, so I used the R key as a working restart option for now.",
+        "evidence": "GitHub: CS110-FinalDevelopmentRoad — latest Clocked Out development commit.",
+        "tasks": [
+          {
+            "title": "Build:Player movement, interactions, scares, save system, escape",
+            "due": "2026-12-08T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+            "due": "2026-12-14T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+            "due": "2026-12-17T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Confirm approved public-release platform for Clocked Out",
+            "due": "2026-12-01T23:00",
+            "done": false,
+            "result": ""
+          }
+        ]
       }
     ]
   },
   "team": {
     "name": "VideoGameDesign",
     "mode": "solo",
-    "project": "",
+    "project": "Clocked Out",
     "projectRepo": "",
     "members": [
       {
@@ -81,9 +372,165 @@
     ]
   },
   "sharedPlan": {
-    "goal": "",
-    "plan": "",
-    "tasks": []
+    "goal": "I will create a working first-person horror scene in Unity called Clocked Out. The player will explore a restaurant after closing, interact with objects, experience scripted scares, and find a way to escape. The smallest working version will have one playable level with a clear ending.",
+    "plan": "I chose Unity and C# because I have used them before and want to improve my game-development skills. I decided to use one restaurant level so I can focus on making the game work and feel scary. I will build the basic gameplay first, test it, fix problems, and then add the save system and other requirements from my final plan. I will keep my source code and evidence in GitHub.",
+    "board": {
+      "nodes": [
+        {
+          "id": "8e0639e2-a44d-403f-bd9f-72dd126a4a45",
+          "kind": "box",
+          "x": 8.012963598901138,
+          "y": 170.9765625,
+          "w": 150,
+          "h": 70,
+          "text": "Goal: Playable horror game",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "8ab5a8a9-19b8-4eb5-ae35-7ff52c2064c7",
+          "kind": "box",
+          "x": 210,
+          "y": 170.1341432005495,
+          "w": 150,
+          "h": 70,
+          "text": "Inputs: Unity, C# scripts, restaurant assets, audio",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "4133f6cd-246e-499c-8fd3-43e7d2ec1591",
+          "kind": "box",
+          "x": 400,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Build:Player movement, interactions, scares, save system, escape",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "33986e82-2dfc-40f5-b86e-560731150af2",
+          "kind": "box",
+          "x": 590,
+          "y": 169.84439388736268,
+          "w": 150,
+          "h": 70,
+          "text": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+          "owner": "",
+          "due": "",
+          "description": ""
+        },
+        {
+          "id": "b116873d-5f2a-4c35-b3b7-f210a7d7f168",
+          "kind": "box",
+          "x": 780,
+          "y": 170,
+          "w": 150,
+          "h": 70,
+          "text": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+          "owner": "",
+          "due": "",
+          "description": ""
+        }
+      ],
+      "edges": [
+        {
+          "from": "8e0639e2-a44d-403f-bd9f-72dd126a4a45",
+          "to": "8ab5a8a9-19b8-4eb5-ae35-7ff52c2064c7"
+        },
+        {
+          "from": "8ab5a8a9-19b8-4eb5-ae35-7ff52c2064c7",
+          "to": "4133f6cd-246e-499c-8fd3-43e7d2ec1591"
+        },
+        {
+          "from": "4133f6cd-246e-499c-8fd3-43e7d2ec1591",
+          "to": "33986e82-2dfc-40f5-b86e-560731150af2"
+        },
+        {
+          "from": "33986e82-2dfc-40f5-b86e-560731150af2",
+          "to": "b116873d-5f2a-4c35-b3b7-f210a7d7f168"
+        }
+      ],
+      "strokes": [
+        {
+          "id": "d4679c21-e315-44af-8bca-368399cbba4f",
+          "color": "#25535e",
+          "width": 5,
+          "points": [
+            [
+              62.956086881868146,
+              61.41612293956052
+            ]
+          ]
+        }
+      ],
+      "tabs": [
+        {
+          "id": "86abbc22-efc7-4651-a52e-962554a9c34e",
+          "name": "Board 2",
+          "color": "#f2c66f",
+          "board": {
+            "nodes": [],
+            "edges": [],
+            "strokes": []
+          }
+        }
+      ]
+    },
+    "tasks": [
+      {
+        "id": "node-4133f6cd-246e-499c-8fd3-43e7d2ec1591",
+        "title": "Build:Player movement, interactions, scares, save system, escape",
+        "owner": "Kevin Contreras",
+        "due": "2026-12-08T23:30",
+        "done": false,
+        "result": "",
+        "description": "A Unity build lets the player move through the restaurant, interact with objects, experience scripted scares, and reach the ending. Progress saves and restores after closing and reopening the game. The code is organized into separate systems, and invalid save data is handled safely.",
+        "nodeId": "4133f6cd-246e-499c-8fd3-43e7d2ec1591",
+        "dependsOn": []
+      },
+      {
+        "id": "node-33986e82-2dfc-40f5-b86e-560731150af2",
+        "title": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+        "owner": "Kevin Contreras",
+        "due": "2026-12-14T23:30",
+        "done": false,
+        "result": "",
+        "description": "I have recorded expected and actual gameplay and save results, run automated normal, boundary, and failure tests that detect a defect, and measured performance before and after an improvement. At least three consenting playtesters have tried the game. I have documented their feedback, fixes, and retest results.",
+        "nodeId": "33986e82-2dfc-40f5-b86e-560731150af2",
+        "dependsOn": [
+          "node-4133f6cd-246e-499c-8fd3-43e7d2ec1591"
+        ]
+      },
+      {
+        "id": "node-b116873d-5f2a-4c35-b3b7-f210a7d7f168",
+        "title": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+        "owner": "Kevin Contreras",
+        "due": "2026-12-17T23:30",
+        "done": false,
+        "result": "",
+        "description": "The game has an accessible working release on an instructor-approved platform, versioned release notes, and run instructions. The responsive HTML product page has accurate screenshots, features, credits, accessibility information, and a working release link. I can reproduce the build, show its checks and version naming, and explain recovery steps. My source, evidence map, architecture diagram, maintenance guide, and individual explanation are ready for submission.",
+        "nodeId": "b116873d-5f2a-4c35-b3b7-f210a7d7f168",
+        "dependsOn": [
+          "node-33986e82-2dfc-40f5-b86e-560731150af2"
+        ]
+      },
+      {
+        "id": "679bee6d-addc-413c-a208-dc6fd7f920f1",
+        "title": "Confirm approved public-release platform for Clocked Out",
+        "owner": "Kevin Contreras",
+        "due": "2026-12-01T23:00",
+        "done": false,
+        "result": "",
+        "description": "I have confirmation from my instructor that the platform is approved for R19. I have checked that I can publish an accessible working game build, release notes, and run instructions there before the deadline.",
+        "nodeId": "",
+        "dependsOn": []
+      }
+    ]
   },
   "completedReports": []
 }
