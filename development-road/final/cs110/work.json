@@ -148,9 +148,9 @@
     "dailyDraft": {
       "meeting": "CS110-2026-12-01",
       "worked": "Today I continued developing my Unity game, Clocked Out. I added a collectible key, a locked exit door, an escape screen, and a restart system that lets the player press R to restart the game after escaping. I also tested the interactions, fixed problems with the UI and restart system, and committed my progress to GitHub.",
-      "next": "",
-      "blocker": "",
-      "evidence": ""
+      "next": "Next I will continue improving the restaurant environment and add more gameplay, visuals, and polish to make the game feel more complete.",
+      "blocker": "I had trouble getting the Restart button to respond to mouse clicks, so I used the R key as a working restart option for now.",
+      "evidence": "GitHub: CS110-FinalDevelopmentRoad — latest Clocked Out development commit."
     },
     "requirements": [
       {
@@ -296,6 +296,40 @@
         "next": "I will open the GitHub-connected copy of Clocked Out in Unity Hub and test the note interaction again to make sure that copy works.",
         "blocker": "I have not verified that the GitHub-connected copy runs correctly yet. I am keeping my original project until I finish that test.",
         "evidence": "GitHub: https://github.com/Kon-6/CS110-FinalDevelopmentRoad  Folder: ClockedOut Commit: Add ClockedOut Project",
+        "tasks": [
+          {
+            "title": "Build:Player movement, interactions, scares, save system, escape",
+            "due": "2026-12-08T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+            "due": "2026-12-14T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+            "due": "2026-12-17T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Confirm approved public-release platform for Clocked Out",
+            "due": "2026-12-01T23:00",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "revision": 1,
+        "worked": "Today I continued developing my Unity game, Clocked Out. I added a collectible key, a locked exit door, an escape screen, and a restart system that lets the player press R to restart the game after escaping. I also tested the interactions, fixed problems with the UI and restart system, and committed my progress to GitHub.",
+        "next": "Next I will continue improving the restaurant environment and add more gameplay, visuals, and polish to make the game feel more complete.",
+        "blocker": "I had trouble getting the Restart button to respond to mouse clicks, so I used the R key as a working restart option for now.",
+        "evidence": "GitHub: CS110-FinalDevelopmentRoad — latest Clocked Out development commit.",
         "tasks": [
           {
             "title": "Build:Player movement, interactions, scares, save system, escape",
