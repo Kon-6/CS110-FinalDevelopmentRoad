@@ -1,22 +1,72 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class PlayerInteract : MonoBehaviour
 {
     public float interactDistance = 3f;
     public GameObject interactionPrompt;
     public GameObject notePanel;
+    public GameObject escapePanel;
+
+    private bool hasKey = false;
 
     void Update()
     {
+        if (escapePanel != null &&
+            escapePanel.activeSelf &&
+            Keyboard.current != null &&
+            Keyboard.current.rKey.wasPressedThisFrame)
+        {
+            RestartGame();
+            return;
+        }
+        
         Ray ray = new Ray(transform.position, transform.forward);
 
         bool lookingAtTable =
             Physics.Raycast(ray, out RaycastHit hit, interactDistance)
             && hit.collider.gameObject.name == "MysteriousNote";
+
+        bool lookingAtKey =
+            hit.collider != null &&
+            hit.collider.gameObject.name == "Key";
+
+        bool lookingAtDoor =
+            hit.collider != null &&
+            hit.collider.gameObject.name == "ExitDoor";
+
         if (Keyboard.current != null &&
             Keyboard.current.eKey.wasPressedThisFrame)
         {
+            if (lookingAtKey && !hasKey)
+            {
+                hasKey = true;
+                Destroy(hit.collider.gameObject);
+                Debug.Log("Key collected!");
+                return;
+            }
+            if (lookingAtDoor)
+            {
+                if (hasKey)
+                {
+                    Debug.Log("You escaped!");
+
+                    if (escapePanel != null)
+                    {
+                        escapePanel.SetActive(true);
+                        Time.timeScale = 0f;
+
+                        Cursor.lockState = CursorLockMode.None;
+                        Cursor.visible = true;
+                    }
+                }
+                else
+                {
+                    Debug.Log("The door is locked. Find the key.");
+                }
+                return;
+            }
             Debug.Log(hit.collider != null
             ? "Hit: " + hit.collider.gameObject.name
             : "Hit: nothing");
@@ -27,22 +77,27 @@ public class PlayerInteract : MonoBehaviour
             interactionPrompt.SetActive(lookingAtTable);
         }
 
-        if (lookingAtTable &&
-                Keyboard.current != null &&
-                Keyboard.current.eKey.wasPressedThisFrame)
+        if (Keyboard.current != null &&
+    Keyboard.current.eKey.wasPressedThisFrame)
         {
-            Debug.Log("The note reads: Don't stay after closing.");
-
             if (notePanel != null)
             {
-                notePanel.SetActive(true);
+                if (notePanel.activeSelf)
+                {
+                    notePanel.SetActive(false);
+                }
+                else if (lookingAtTable)
+                {
+                    notePanel.SetActive(true);
+                }
             }
         }
-                if (Keyboard.current != null &&
-            Keyboard.current.escapeKey.wasPressedThisFrame &&
-            notePanel != null)
-        {
-            notePanel.SetActive(false);
-        }
+    }
+    public void RestartGame()
+    {
+        Debug.Log("RESTART BUTTON CLICKED");
+
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("Restaurant");
     }
 }
