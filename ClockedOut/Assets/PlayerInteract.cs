@@ -8,6 +8,10 @@ public class PlayerInteract : MonoBehaviour
     public GameObject interactionPrompt;
     public GameObject notePanel;
     public GameObject escapePanel;
+    public GameObject ceilingLight1;
+    public GameObject ceilingLight2;
+    public AudioSource blackoutAudio;
+    public GameObject shadowFigure;
 
     private bool hasKey = false;
 
@@ -21,7 +25,7 @@ public class PlayerInteract : MonoBehaviour
             RestartGame();
             return;
         }
-        
+
         Ray ray = new Ray(transform.position, transform.forward);
 
         bool lookingAtTable =
@@ -44,6 +48,27 @@ public class PlayerInteract : MonoBehaviour
                 hasKey = true;
                 Destroy(hit.collider.gameObject);
                 Debug.Log("Key collected!");
+
+                if (blackoutAudio != null)
+                {
+                    blackoutAudio.Play();
+                }
+
+                if (ceilingLight1 != null)
+                {
+                    ceilingLight1.SetActive(false);
+                }
+
+                if (ceilingLight2 != null)
+                {
+                    ceilingLight2.SetActive(false);
+                }
+                
+                if (shadowFigure != null)
+                {
+                    shadowFigure.SetActive(true);
+                }
+
                 return;
             }
             if (lookingAtDoor)
