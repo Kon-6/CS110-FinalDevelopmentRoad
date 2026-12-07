@@ -8,6 +8,7 @@ public class ShadowMovement : MonoBehaviour
     public float stopDistance = 1.2f;
     public GameObject deathPanel;
     public AudioSource jumpscareAudio;
+    public AudioSource monsterFootstepAudio;
 
     private bool playerCaught = false;
 
@@ -25,6 +26,16 @@ public class ShadowMovement : MonoBehaviour
         }
 
         if (player == null) return;
+        
+        if (Time.timeScale == 0f)
+        {
+            if (monsterFootstepAudio != null)
+            {
+                monsterFootstepAudio.Stop();
+            }
+
+            return;
+        }
 
         Vector3 target = player.position;
         target.y = transform.position.y;
@@ -33,6 +44,11 @@ public class ShadowMovement : MonoBehaviour
 
         if (distance > stopDistance)
         {
+            if (monsterFootstepAudio != null && !monsterFootstepAudio.isPlaying)
+            {
+                monsterFootstepAudio.Play();
+            }
+
             transform.position = Vector3.MoveTowards(
                 transform.position,
                 target,
@@ -44,7 +60,11 @@ public class ShadowMovement : MonoBehaviour
         else if (Time.timeScale > 0f)
         {
             playerCaught = true;
-            
+
+            if (monsterFootstepAudio != null)
+            {
+                monsterFootstepAudio.Stop();
+            }
             if (jumpscareAudio != null)
             {
                 jumpscareAudio.Play();

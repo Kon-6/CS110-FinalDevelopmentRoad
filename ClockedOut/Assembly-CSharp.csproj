@@ -53,6 +53,7 @@
     <Analyzer Include="/Applications/Unity/Hub/Editor/6000.6.8f1/Unity.app/Contents/Resources/Scripting/BCLExtensions/TargetingPacks/netstandard2.1/analyzers/dotnet/roslyn4.0/cs/System.Text.Json.SourceGeneration.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets/KitchenDoorController.cs" />
     <Compile Include="Assets/ShadowMovement.cs" />
     <Compile Include="Assets/LightFlicker.cs" />
     <Compile Include="Assets/PlayerInteract.cs" />
