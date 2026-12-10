@@ -58,6 +58,7 @@
     <Compile Include="Assets/LightFlicker.cs" />
     <Compile Include="Assets/PlayerInteract.cs" />
     <Compile Include="Assets/PlayerMovement.cs" />
+    <Compile Include="Assets/Monster/MonsterHeadTwitch.cs" />
     <Compile Include="Assets/PlayerFootsteps.cs" />
     <Compile Include="Assets/TutorialInfo/Readme.cs" />
     <Compile Include="Assets/MouseLook.cs" />
