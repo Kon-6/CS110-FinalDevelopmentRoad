@@ -11,10 +11,14 @@ public class ShadowMovement : MonoBehaviour
     public AudioSource jumpscareAudio;
     public AudioSource monsterFootstepAudio;
     public Transform monsterHead;
+    public Transform jumpscarePoint;
     public Camera playerCamera;
     public AudioSource monsterBreathingAudio;
     public float jumpscareDuration = 1.2f;
     public Animator monsterAnimator;
+    public GameObject jumpscareModel;
+    public Camera jumpscareCamera;
+    public GameObject interactionPrompt;
 
     private bool playerCaught = false;
 
@@ -80,81 +84,53 @@ public class ShadowMovement : MonoBehaviour
         }
     }
 
-
-
     IEnumerator PlayJumpscare()
     {
+        Time.timeScale = 0f;
+
         if (monsterBreathingAudio != null)
             monsterBreathingAudio.Stop();
 
-        Time.timeScale = 0f;
+        if (monsterAnimator != null)
+            monsterAnimator.speed = 0f;
 
-        if (playerCamera != null && monsterHead != null)
+        if (interactionPrompt != null)
+            interactionPrompt.SetActive(false);
+
+        if (jumpscareModel != null)
+            jumpscareModel.SetActive(true);
+
+        if (jumpscareCamera != null)
         {
-            MouseLook mouseLook =
-                playerCamera.GetComponent<MouseLook>();
+            jumpscareCamera.gameObject.SetActive(true);
 
-            if (mouseLook != null)
-                mouseLook.enabled = false;
+            if (playerCamera != null)
+                playerCamera.enabled = false;
 
-            Light flashlight =
-                playerCamera.GetComponentInChildren<Light>();
-
-            if (flashlight != null)
-                flashlight.enabled = false;
-
-            Vector3 direction = transform.forward;
-            direction.y = 0f;
-            direction.Normalize();
-
-            Vector3 cameraPosition =
-                monsterHead.position + direction * 0.85f;
-
-            cameraPosition.y += 0.35f;
-
-            playerCamera.transform.position = cameraPosition;
-            playerCamera.transform.LookAt(
-                monsterHead.position + Vector3.up * 0.25f);
-
-            Quaternion cameraRotation =
-                playerCamera.transform.rotation;
-
-            GameObject scareLight =
-                new GameObject("JumpscareLight");
-
-            scareLight.transform.SetParent(
-                playerCamera.transform, false);
-
-            Light light = scareLight.AddComponent<Light>();
-            light.type = LightType.Point;
-            light.color = new Color(1f, 0.65f, 0.5f);
-            light.intensity = 0.3f;
-            light.range = 2f;
-
-            if (monsterAnimator != null)
-            {
-                monsterAnimator.updateMode =
-                    AnimatorUpdateMode.UnscaledTime;
-
-                monsterAnimator.Play("MonsterAttack", 0, 0f);
-            }
+            Vector3 originalPosition =
+                jumpscareCamera.transform.localPosition;
 
             float timer = 0f;
 
             while (timer < jumpscareDuration)
             {
-                playerCamera.transform.position =
-                    cameraPosition +
-                    Random.insideUnitSphere * 0.015f;
+                float progress =
+                    Mathf.Clamp01(timer / 0.25f);
 
-                playerCamera.transform.rotation =
-                    cameraRotation;
+                jumpscareCamera.fieldOfView =
+                    Mathf.Lerp(30f, 22f, progress);
+
+                jumpscareCamera.transform.localPosition =
+                    originalPosition +
+                    Random.insideUnitSphere * 0.01f;
 
                 timer += Time.unscaledDeltaTime;
+
                 yield return null;
             }
 
-            Destroy(scareLight);
+            jumpscareCamera.transform.localPosition =
+                originalPosition;
         }
         else
         {
@@ -162,12 +138,10 @@ public class ShadowMovement : MonoBehaviour
                 jumpscareDuration);
         }
 
-        if (monsterAnimator != null)
-            monsterAnimator.speed = 0f;
+        if (jumpscareModel != null)
+            jumpscareModel.SetActive(false);
 
         if (deathPanel != null)
             deathPanel.SetActive(true);
     }
-
-
 }
