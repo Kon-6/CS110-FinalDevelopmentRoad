@@ -58,11 +58,11 @@ public class ShadowMovement : MonoBehaviour
 
         float distance = Vector3.Distance(transform.position, target);
 
-        bool wallBetween = Physics.Linecast(
-            transform.position + Vector3.up * 0.4f,
-            target + Vector3.up * 0.4f);
+        bool wallBetween = agent != null &&
+            agent.isOnNavMesh &&
+            agent.Raycast(target, out NavMeshHit hit);
 
-        if (distance > stopDistance)
+        if (distance > stopDistance || wallBetween)
         {
             if (monsterFootstepAudio != null && !monsterFootstepAudio.isPlaying)
             {
