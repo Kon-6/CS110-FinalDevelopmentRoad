@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.AI;
 using UnityEngine.SceneManagement;
 using System.Collections;
 
@@ -16,12 +17,17 @@ public class ShadowMovement : MonoBehaviour
     public AudioSource monsterBreathingAudio;
     public float jumpscareDuration = 1.2f;
     public Animator monsterAnimator;
+    private NavMeshAgent agent;
     public GameObject jumpscareModel;
     public Camera jumpscareCamera;
     public GameObject interactionPrompt;
 
     private bool playerCaught = false;
 
+    void Awake()
+    {
+        agent = GetComponent<NavMeshAgent>();
+    }
     void Update()
     {
         if (playerCaught)
@@ -52,6 +58,10 @@ public class ShadowMovement : MonoBehaviour
 
         float distance = Vector3.Distance(transform.position, target);
 
+        bool wallBetween = Physics.Linecast(
+            transform.position + Vector3.up * 0.4f,
+            target + Vector3.up * 0.4f);
+
         if (distance > stopDistance)
         {
             if (monsterFootstepAudio != null && !monsterFootstepAudio.isPlaying)
@@ -59,17 +69,21 @@ public class ShadowMovement : MonoBehaviour
                 monsterFootstepAudio.Play();
             }
 
-            transform.position = Vector3.MoveTowards(
-                transform.position,
-                target,
-                moveSpeed * Time.deltaTime
-            );
-
-            transform.LookAt(target);
+            if (agent != null && agent.isOnNavMesh)
+            {
+                agent.speed = moveSpeed;
+                agent.stoppingDistance = stopDistance - 0.2f;
+                agent.SetDestination(player.position);
+            }
         }
         else if (Time.timeScale > 0f)
         {
             playerCaught = true;
+            if (agent != null && agent.isOnNavMesh)
+            {
+                agent.isStopped = true;
+                agent.ResetPath();
+            }
 
             if (monsterFootstepAudio != null)
             {
