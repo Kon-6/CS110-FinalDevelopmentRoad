@@ -10,6 +10,7 @@ public class PlayerInteract : MonoBehaviour
     public GameObject escapePanel;
     public GameObject ceilingLight1;
     public GameObject ceilingLight2;
+    public GameObject kitchenCeilingLight;
     public AudioSource blackoutAudio;
     public GameObject shadowFigure;
 
@@ -62,6 +63,11 @@ public class PlayerInteract : MonoBehaviour
                 if (ceilingLight2 != null)
                 {
                     ceilingLight2.SetActive(false);
+                }
+
+                if (kitchenCeilingLight != null)
+                {
+                    kitchenCeilingLight.SetActive(false);
                 }
                 
                 if (shadowFigure != null)
