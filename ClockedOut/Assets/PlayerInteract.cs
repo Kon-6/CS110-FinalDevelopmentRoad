@@ -7,10 +7,12 @@ public class PlayerInteract : MonoBehaviour
     public float interactDistance = 3f;
     public GameObject interactionPrompt;
     public GameObject notePanel;
+    public GameObject employeeReportPanel;
     public GameObject escapePanel;
     public GameObject ceilingLight1;
     public GameObject ceilingLight2;
     public GameObject kitchenCeilingLight;
+    public GameObject officeCeilingLight;
     public AudioSource blackoutAudio;
     public GameObject shadowFigure;
 
@@ -41,9 +43,20 @@ public class PlayerInteract : MonoBehaviour
             hit.collider != null &&
             hit.collider.gameObject.name == "ExitDoor";
 
+        bool lookingAtReport =
+            hit.collider != null &&
+            hit.collider.gameObject.name == "EmployeeReport";
+
         if (Keyboard.current != null &&
             Keyboard.current.eKey.wasPressedThisFrame)
         {
+            if (employeeReportPanel != null &&
+                (lookingAtReport || employeeReportPanel.activeSelf))
+            {
+                employeeReportPanel.SetActive(!employeeReportPanel.activeSelf);
+                return;
+            }
+
             if (lookingAtKey && !hasKey)
             {
                 hasKey = true;
@@ -68,6 +81,11 @@ public class PlayerInteract : MonoBehaviour
                 if (kitchenCeilingLight != null)
                 {
                     kitchenCeilingLight.SetActive(false);
+                }
+
+                if (officeCeilingLight != null)
+                {
+                    officeCeilingLight.SetActive(false);
                 }
                 
                 if (shadowFigure != null)
@@ -105,7 +123,7 @@ public class PlayerInteract : MonoBehaviour
 
         if (interactionPrompt != null)
         {
-            interactionPrompt.SetActive(lookingAtTable);
+            interactionPrompt.SetActive(lookingAtTable || lookingAtReport);
         }
 
         if (Keyboard.current != null &&
