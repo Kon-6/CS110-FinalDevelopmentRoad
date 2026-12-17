@@ -13,6 +13,16 @@ public class KitchenDoorController : MonoBehaviour
 
     private bool isOpen = false;
     private AudioSource doorAudio;
+    public void OpenForMonster()
+    {
+        if (!isOpen)
+        {
+            isOpen = true;
+
+            if (doorAudio != null)
+                doorAudio.Play();
+        }
+    }
 
     void Start()
     {

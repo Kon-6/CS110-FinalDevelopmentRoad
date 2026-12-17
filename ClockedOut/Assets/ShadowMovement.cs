@@ -21,6 +21,11 @@ public class ShadowMovement : MonoBehaviour
     public GameObject jumpscareModel;
     public Camera jumpscareCamera;
     public GameObject interactionPrompt;
+    public SingleDoorController officeDoor;
+    public SingleDoorController storageDoor;
+    public SingleDoorController breakRoomDoor;
+    public KitchenDoorController kitchenDoor;
+    public float doorOpenDistance = 2.5f;
 
     private bool playerCaught = false;
 
@@ -51,6 +56,34 @@ public class ShadowMovement : MonoBehaviour
             }
 
             return;
+        }
+
+        if (officeDoor != null &&
+            Vector3.Distance(transform.position,
+            officeDoor.transform.position) <= doorOpenDistance)
+        {
+            officeDoor.OpenForMonster();
+        }
+
+        if (storageDoor != null &&
+            Vector3.Distance(transform.position,
+            storageDoor.transform.position) <= doorOpenDistance)
+        {
+            storageDoor.OpenForMonster();
+        }
+
+        if (breakRoomDoor != null &&
+            Vector3.Distance(transform.position,
+            breakRoomDoor.transform.position) <= doorOpenDistance)
+        {
+            breakRoomDoor.OpenForMonster();
+        }
+        
+        if (kitchenDoor != null &&
+            Vector3.Distance(transform.position,
+            kitchenDoor.transform.position) <= doorOpenDistance)
+        {
+            kitchenDoor.OpenForMonster();
         }
 
         Vector3 target = player.position;
