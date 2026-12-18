@@ -156,6 +156,12 @@
         "test": "Added the PauseMenu script without rewriting PlayerMovement or MouseLook.\n\nPress ESC → Gameplay pauses and the pause menu appears → Passed.\n\nResume game → Movement and camera controls return → Passed.",
         "link": "GitHub: https://github.com/Kon-6/CS110-FinalDevelopmentRoad Folder: ClockedOut/Assets/ Commit: af26301 Files: PauseMenu.cs, PlayerMovement.cs, MouseLook.cs, PlayerInteract.cs, FlashLightToggle.cs",
         "done": true
+      },
+      "tests": {
+        "result": "I created three automated regression tests using Unity Test Runner to test my flashlight system. The tests cover normal behavior, repeated collection and a missing Light component. The tests detected a MissingComponentException, which I fixed by adding null checks to the flashlight script. I reran the same tests and all three passed.",
+        "test": "Normal: Collect flashlight → Light turns on → Passed.\n\nBoundary: Collect flashlight twice → Light remains on → Passed.\n\nFailure: Missing Light component → Handle safely without throwing an exception → Failed before fix, passed after fix.\n\nBefore fix: 2 passed, 1 failed.\nAfter fix: 3 passed, 0 failed.",
+        "link": "ClockedOut/Assets/ClockedOutTests/FlashlightTests.cs ClockedOut/Assets/FlashLightToggle.cs Tests_BeforeFix.xml Tests_AfterFix.xml",
+        "done": true
       }
     },
     "dailyDraft": {
