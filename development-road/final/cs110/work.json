@@ -165,9 +165,9 @@
       },
       "secure": {
         "result": "My game validates player interactions to prevent unauthorized access to locked areas, duplicate key collection and interaction with objects outside the allowed distance. I also added null checks to prevent errors when the flashlight component is missing. My gameplay scripts do not request personal information, passwords or account details. Debug messages only record gameplay events.",
-        "test": "",
-        "link": "",
-        "done": false
+        "test": "Open exit without key → Access denied → Passed.\n\nOpen office without key → Door remains locked → Passed.\n\nInteract from too far away → No interaction → Passed.\n\nCollect key repeatedly → No duplicate collection → Passed.\n\nUse flashlight before pickup → Remains off → Passed.\n\nMissing Light component → No exception → Passed after fix.",
+        "link": "ClockedOut/Assets/PlayerInteract.cs ClockedOut/Assets/SingleDoorController.cs ClockedOut/Assets/FlashLightToggle.cs ClockedOut/Assets/ClockedOutTests/FlashlightTests.cs Tests_BeforeFix.xml Tests_AfterFix.xml",
+        "done": true
       }
     },
     "dailyDraft": {
