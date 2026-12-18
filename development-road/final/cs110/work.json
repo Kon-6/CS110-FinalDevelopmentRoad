@@ -144,7 +144,14 @@
       "personal": "I am working solo, so I will be responsible for designing, building, testing, and documenting the game. I understand the pipeline as setting a goal, gathering the code and assets, building a working feature, testing the actual result against what I expected, and fixing it before delivery. I will keep records of my changes and be prepared to explain how my C# scripts work.",
       "questions": "I need to confirm which public-release platform my instructor approves. My biggest risk is finishing all the selected requirements by the deadline. I will test whether the player can complete the game, whether progress saves and restores correctly, and how the game handles invalid save data. I will also run automated tests, measure performance, collect feedback from at least three consenting playtesters, fix problems, and retest the published build and links."
     },
-    "evidence": {},
+    "evidence": {
+      "core": {
+        "result": "I developed Clocked Out, a first-person horror game using Unity 6 and C#. The game includes player movement, flashlight controls, interactive doors, collectible keys, readable notes, a monster chase system, sound effects, a pause menu, and escape and death endings. I also created a working browser build and tested it on itch.io.",
+        "test": "Press F → Flashlight turns on or off → Passed.\nPress E near a note → Note opens → Passed.\nCollect the key → Power outage and monster chase begin → Passed.\nPress ESC → Game pauses → Passed.\nGet caught by the monster → Death screen appears → Passed.\nPress R after death → Game restarts → Passed.\nUnlock the exit → Escape ending appears → Passed.",
+        "link": "",
+        "done": false
+      }
+    },
     "dailyDraft": {
       "meeting": "CS110-2026-12-01",
       "worked": "Today I continued developing my Unity game, Clocked Out. I added a collectible key, a locked exit door, an escape screen, and a restart system that lets the player press R to restart the game after escaping. I also tested the interactions, fixed problems with the UI and restart system, and committed my progress to GitHub.",
