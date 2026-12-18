@@ -171,9 +171,9 @@
       },
       "pipeline": {
         "result": "I created a repeatable build process using Unity 6 Web Build Profiles. I created two separate versioned builds of Clocked Out. Each build uses the same scene order, compression settings and browser resolution. I preserved the previous build so I can restore it if a newer version introduces a problem.",
-        "test": "",
-        "link": "",
-        "done": false
+        "test": "Build version 0.1.0 → Generate playable browser game → Passed.\n\nRun automated flashlight tests → All three tests pass after fixing the defect → Passed.\n\nRebuild updated game → Unity successfully compiles the web build → Passed.\n\nRecovery procedure → If the updated version fails, restore the previous working ZIP on itch.io and retest.",
+        "link": "ClockedOutWeb_v0.1.0.zip ClockedOutWeb_v0.1.1.zip Tests_BeforeFix.xml Tests_AfterFix.xml Unity Web Build Profile Build completion screenshots",
+        "done": true
       }
     },
     "dailyDraft": {
