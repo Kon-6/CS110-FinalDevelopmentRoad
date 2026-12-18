@@ -168,6 +168,12 @@
         "test": "Open exit without key → Access denied → Passed.\n\nOpen office without key → Door remains locked → Passed.\n\nInteract from too far away → No interaction → Passed.\n\nCollect key repeatedly → No duplicate collection → Passed.\n\nUse flashlight before pickup → Remains off → Passed.\n\nMissing Light component → No exception → Passed after fix.",
         "link": "ClockedOut/Assets/PlayerInteract.cs ClockedOut/Assets/SingleDoorController.cs ClockedOut/Assets/FlashLightToggle.cs ClockedOut/Assets/ClockedOutTests/FlashlightTests.cs Tests_BeforeFix.xml Tests_AfterFix.xml",
         "done": true
+      },
+      "pipeline": {
+        "result": "I created a repeatable build process using Unity 6 Web Build Profiles. I created two separate versioned builds of Clocked Out. Each build uses the same scene order, compression settings and browser resolution. I preserved the previous build so I can restore it if a newer version introduces a problem.",
+        "test": "",
+        "link": "",
+        "done": false
       }
     },
     "dailyDraft": {
