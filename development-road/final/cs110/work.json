@@ -148,8 +148,14 @@
       "core": {
         "result": "I developed Clocked Out, a first-person horror game using Unity 6 and C#. The game includes player movement, flashlight controls, interactive doors, collectible keys, readable notes, a monster chase system, sound effects, a pause menu, and escape and death endings. I also created a working browser build and tested it on itch.io.",
         "test": "Press F → Flashlight turns on or off → Passed.\nPress E near a note → Note opens → Passed.\nCollect the key → Power outage and monster chase begin → Passed.\nPress ESC → Game pauses → Passed.\nGet caught by the monster → Death screen appears → Passed.\nPress R after death → Game restarts → Passed.\nUnlock the exit → Escape ending appears → Passed.",
-        "link": "",
-        "done": false
+        "link": "GitHub: https://github.com/Kon-6/CS110-FinalDevelopmentRoad Source: ClockedOut/Assets/ Commit: af26301 Build: ClockedOutWeb_v0.1.0.zip Browser build: itch.io draft",
+        "done": true
+      },
+      "modular": {
+        "result": "I organized my game into separate C# scripts, each responsible for a different feature. PlayerMovement handles movement, MouseLook controls the camera, PlayerInteract handles interactions, FlashLightToggle controls the flashlight, and PauseMenu manages pausing. This allows me to add or modify features without rewriting unrelated systems.",
+        "test": "Added the PauseMenu script without rewriting PlayerMovement or MouseLook.\n\nPress ESC → Gameplay pauses and the pause menu appears → Passed.\n\nResume game → Movement and camera controls return → Passed.",
+        "link": "GitHub: https://github.com/Kon-6/CS110-FinalDevelopmentRoad Folder: ClockedOut/Assets/ Commit: af26301 Files: PauseMenu.cs, PlayerMovement.cs, MouseLook.cs, PlayerInteract.cs, FlashLightToggle.cs",
+        "done": true
       }
     },
     "dailyDraft": {
