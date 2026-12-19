@@ -196,10 +196,10 @@
     },
     "dailyDraft": {
       "meeting": "CS110-2026-12-17",
-      "worked": "I completed automated regression tests for my flashlight system and fixed a missing Light component error. I also created two versioned WebGL builds and tested the game in a browser.",
-      "next": "Publish my game on itch.io, complete my product website, and prepare my final submission.",
-      "blocker": "",
-      "evidence": "ClockedOut/Assets/ClockedOutTests/FlashlightTests.cs ClockedOutWeb_v0.1.0.zip ClockedOutWeb_v0.1.1.zip"
+      "worked": "I published Clocked Out on itch.io, created a product website using GitHub Pages, tested rendering performance, updated my GitHub repository, and completed my README documentation. I also pinned my completed project release.",
+      "next": "Generate my individual FINAL submission code and submit my completed project through Canvas.",
+      "blocker": "The website is preventing me from generating my FINAL code because of missing daily report receipts.",
+      "evidence": "https://github.com/Kon-6/CS110-FinalDevelopmentRoad/commit/315c0f703458c8d8b7adf69887782c5737b47605"
     },
     "requirements": [
       {
@@ -413,6 +413,40 @@
         "next": "Publish my game on itch.io, complete my product website, and prepare my final submission.",
         "blocker": "",
         "evidence": "ClockedOut/Assets/ClockedOutTests/FlashlightTests.cs ClockedOutWeb_v0.1.0.zip ClockedOutWeb_v0.1.1.zip",
+        "tasks": [
+          {
+            "title": "Build:Player movement, interactions, scares, save system, escape",
+            "due": "2026-12-08T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+            "due": "2026-12-14T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+            "due": "2026-12-17T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Confirm approved public-release platform for Clocked Out",
+            "due": "2026-12-01T23:00",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "revision": 2,
+        "worked": "I published Clocked Out on itch.io, created a product website using GitHub Pages, tested rendering performance, updated my GitHub repository, and completed my README documentation. I also pinned my completed project release.",
+        "next": "Generate my individual FINAL submission code and submit my completed project through Canvas.",
+        "blocker": "The website is preventing me from generating my FINAL code because of missing daily report receipts.",
+        "evidence": "https://github.com/Kon-6/CS110-FinalDevelopmentRoad/commit/315c0f703458c8d8b7adf69887782c5737b47605",
         "tasks": [
           {
             "title": "Build:Player movement, interactions, scares, save system, escape",
