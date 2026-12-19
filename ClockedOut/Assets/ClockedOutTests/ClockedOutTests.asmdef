@@ -1,0 +1,9 @@
+{
+    "name": "ClockedOutTests",
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ]
+}

@@ -9,12 +9,20 @@ public class FlashLightToggle : MonoBehaviour
     void Awake()
     {
         flashlight = GetComponent<Light>();
+
+        if (flashlight == null)
+        {
+            Debug.LogWarning("Missing Light component.");
+            enabled = false;
+            return;
+        }
+
         flashlight.enabled = false;
     }
 
     void Update()
     {
-        if (!hasFlashlight)
+        if (!hasFlashlight || flashlight == null)
             return;
 
         if (Keyboard.current != null &&
@@ -26,6 +34,9 @@ public class FlashLightToggle : MonoBehaviour
 
     public void CollectFlashlight()
     {
+        if (flashlight == null)
+            return;
+
         hasFlashlight = true;
         flashlight.enabled = true;
 
