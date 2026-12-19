@@ -6,6 +6,12 @@ Kevin Contreras · Solo Unity project
 
 Explore a restaurant after closing, read notes, collect keys and escape the monster.
 
+## Run the game
+
+On a desktop browser, select **Run game**, click inside the game and choose **Play**. Use WASD to move, the mouse to look, E to interact, F to toggle the flashlight after picking it up, Esc to pause and R to restart after death.
+
+To run from source, clone this repository and add the [ClockedOut](ClockedOut/) folder in Unity Hub. Use Unity 6000.6.8f1. Let the packages load, open [MainMenu.unity](ClockedOut/Assets/Scenes/MainMenu.unity) and press Play. Start the game from the menu to enter the Restaurant scene.
+
 ## My work and evidence
 
 I built the restaurant escape game and connected the player controls, interactions, lighting and chase sequence. I used AI assistance for debugging, tests, website development and documentation.
