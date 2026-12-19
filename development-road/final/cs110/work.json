@@ -178,8 +178,8 @@
       "release": {
         "result": "I published Clocked Out on itch.io as a free browser-based Unity game. Players can access the game through a public link without downloading or installing anything.",
         "test": "Open game link → Game page loads → Passed.\nClick Run game → Game loads in browser → Passed.\nClick Play → Restaurant scene starts → Passed.",
-        "link": "",
-        "done": false
+        "link": "https://kon-6.itch.io/clocked-out https://github.com/Kon-6/CS110-FinalDevelopmentRoad",
+        "done": true
       }
     },
     "dailyDraft": {
