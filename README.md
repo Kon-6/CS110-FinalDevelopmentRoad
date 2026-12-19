@@ -28,3 +28,7 @@ I built the restaurant escape game and connected the player controls, interactio
 2. Run the EditMode tests. Build and Run into a new versioned folder, such as ClockedOutWeb_v0.1.1. Check the menu, movement, flashlight and interactions in the browser.
 3. Zip the folder contents with index.html at the ZIP root alongside Build and TemplateData. Use the matching version in the archive name, such as ClockedOutWeb_v0.1.1.zip.
 4. Set the ZIP as the browser build on itch.io. Test the public page in a signed-out window. If a release fails, restore the previous working archive, ClockedOutWeb_v0.1.0.zip, and repeat the browser checks.
+
+## 🎬 Official Game Trailer
+
+[Watch the Clocked Out Trailer](https://kon-6.github.io/CS110-FinalDevelopmentRoad/Clocked_Out_Trailer.mp4)
