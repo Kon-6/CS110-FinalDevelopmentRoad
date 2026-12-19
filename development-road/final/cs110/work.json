@@ -156,6 +156,42 @@
         "test": "Added the PauseMenu script without rewriting PlayerMovement or MouseLook.\n\nPress ESC → Gameplay pauses and the pause menu appears → Passed.\n\nResume game → Movement and camera controls return → Passed.",
         "link": "GitHub: https://github.com/Kon-6/CS110-FinalDevelopmentRoad Folder: ClockedOut/Assets/ Commit: af26301 Files: PauseMenu.cs, PlayerMovement.cs, MouseLook.cs, PlayerInteract.cs, FlashLightToggle.cs",
         "done": true
+      },
+      "tests": {
+        "result": "I created three automated regression tests using Unity Test Runner to test my flashlight system. The tests cover normal behavior, repeated collection and a missing Light component. The tests detected a MissingComponentException, which I fixed by adding null checks to the flashlight script. I reran the same tests and all three passed.",
+        "test": "Normal: Collect flashlight → Light turns on → Passed.\n\nBoundary: Collect flashlight twice → Light remains on → Passed.\n\nFailure: Missing Light component → Handle safely without throwing an exception → Failed before fix, passed after fix.\n\nBefore fix: 2 passed, 1 failed.\nAfter fix: 3 passed, 0 failed.",
+        "link": "ClockedOut/Assets/ClockedOutTests/FlashlightTests.cs ClockedOut/Assets/FlashLightToggle.cs Tests_BeforeFix.xml Tests_AfterFix.xml",
+        "done": true
+      },
+      "secure": {
+        "result": "My game validates player interactions to prevent unauthorized access to locked areas, duplicate key collection and interaction with objects outside the allowed distance. I also added null checks to prevent errors when the flashlight component is missing. My gameplay scripts do not request personal information, passwords or account details. Debug messages only record gameplay events.",
+        "test": "Open exit without key → Access denied → Passed.\n\nOpen office without key → Door remains locked → Passed.\n\nInteract from too far away → No interaction → Passed.\n\nCollect key repeatedly → No duplicate collection → Passed.\n\nUse flashlight before pickup → Remains off → Passed.\n\nMissing Light component → No exception → Passed after fix.",
+        "link": "ClockedOut/Assets/PlayerInteract.cs ClockedOut/Assets/SingleDoorController.cs ClockedOut/Assets/FlashLightToggle.cs ClockedOut/Assets/ClockedOutTests/FlashlightTests.cs Tests_BeforeFix.xml Tests_AfterFix.xml",
+        "done": true
+      },
+      "pipeline": {
+        "result": "I created a repeatable build process using Unity 6 Web Build Profiles. I created two separate versioned builds of Clocked Out. Each build uses the same scene order, compression settings and browser resolution. I preserved the previous build so I can restore it if a newer version introduces a problem.",
+        "test": "Build version 0.1.0 → Generate playable browser game → Passed.\n\nRun automated flashlight tests → All three tests pass after fixing the defect → Passed.\n\nRebuild updated game → Unity successfully compiles the web build → Passed.\n\nRecovery procedure → If the updated version fails, restore the previous working ZIP on itch.io and retest.",
+        "link": "ClockedOutWeb_v0.1.0.zip ClockedOutWeb_v0.1.1.zip Tests_BeforeFix.xml Tests_AfterFix.xml Unity Web Build Profile Build completion screenshots",
+        "done": true
+      },
+      "release": {
+        "result": "I published Clocked Out on itch.io as a free browser-based Unity game. Players can access the game through a public link without downloading or installing anything.",
+        "test": "Open game link → Game page loads → Passed.\nClick Run game → Game loads in browser → Passed.\nClick Play → Restaurant scene starts → Passed.",
+        "link": "https://kon-6.itch.io/clocked-out https://github.com/Kon-6/CS110-FinalDevelopmentRoad",
+        "done": true
+      },
+      "sales": {
+        "result": "I published a responsive website for Clocked Out using HTML, CSS and GitHub Pages. The website includes gameplay screenshots, game features, controls, developer credits, accessibility features and a direct link to play my game on itch.io. I used AI assistance to create the website.",
+        "test": "Open website → Game information and screenshots load → Passed.\nClick Play free on itch.io → Game page opens → Passed.\nResize browser window → Layout adjusts to screen size → Passed.\nPress Tab → Play button receives focus → Passed.",
+        "link": "https://kon-6.github.io/CS110-FinalDevelopmentRoad/ File: index.html Commit: 1e5744a",
+        "done": true
+      },
+      "defense": {
+        "result": "I separated my flashlight system into its own C# script. It checks whether the player has collected the flashlight, detects when the F key is pressed and controls whether the light is enabled. I also added a safety check to prevent errors when the Light component is missing.",
+        "test": "Collect flashlight → Light turns on → Passed.\nCollect flashlight twice → Light stays on → Passed.\nMissing Light component → Script handles the error safely → Passed.",
+        "link": "ClockedOut/Assets/FlashLightToggle.cs ClockedOut/Assets/ClockedOutTests/FlashlightTests.cs Commit: a529d25",
+        "done": true
       }
     },
     "dailyDraft": {
