@@ -5,6 +5,7 @@ Kevin Contreras · Solo Unity project
 [Play in your browser](https://kon-6.itch.io/clocked-out) · [Product page](https://kon-6.github.io/CS110-FinalDevelopmentRoad/)
 
 Explore a restaurant after closing, read notes, collect keys and escape the monster.
+Browser Instructions: If a mouse-lock warning appears in Safari, close the message and click inside the game to enable mouse controls.
 
 ## Run the game
 
