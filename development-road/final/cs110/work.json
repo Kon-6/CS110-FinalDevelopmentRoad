@@ -180,6 +180,12 @@
         "test": "Open game link → Game page loads → Passed.\nClick Run game → Game loads in browser → Passed.\nClick Play → Restaurant scene starts → Passed.",
         "link": "https://kon-6.itch.io/clocked-out https://github.com/Kon-6/CS110-FinalDevelopmentRoad",
         "done": true
+      },
+      "sales": {
+        "result": "I published a responsive website for Clocked Out using HTML, CSS and GitHub Pages. The website includes gameplay screenshots, game features, controls, developer credits, accessibility features and a direct link to play my game on itch.io. I used AI assistance to create the website.",
+        "test": "Open website → Game information and screenshots load → Passed.\nClick Play free on itch.io → Game page opens → Passed.\nResize browser window → Layout adjusts to screen size → Passed.\nPress Tab → Play button receives focus → Passed.",
+        "link": "",
+        "done": false
       }
     },
     "dailyDraft": {
