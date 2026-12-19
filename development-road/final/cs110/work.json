@@ -195,11 +195,11 @@
       }
     },
     "dailyDraft": {
-      "meeting": "CS110-2026-12-17",
-      "worked": "I published Clocked Out on itch.io, created a product website using GitHub Pages, tested rendering performance, updated my GitHub repository, and completed my README documentation. I also pinned my completed project release.",
-      "next": "Generate my individual FINAL submission code and submit my completed project through Canvas.",
-      "blocker": "The website is preventing me from generating my FINAL code because of missing daily report receipts.",
-      "evidence": "https://github.com/Kon-6/CS110-FinalDevelopmentRoad/commit/315c0f703458c8d8b7adf69887782c5737b47605"
+      "meeting": "CS110-2026-12-15",
+      "worked": "I worked on developing the employee break room and planning the opening sequence of the game. I also used AI assistance to create a short promotional trailer for Clocked Out.",
+      "next": "Finish the main menu, test gameplay and prepare the browser build for release.",
+      "blocker": "",
+      "evidence": "Clocked_Out_Trailer.mp4"
     },
     "requirements": [
       {
@@ -447,6 +447,142 @@
         "next": "Generate my individual FINAL submission code and submit my completed project through Canvas.",
         "blocker": "The website is preventing me from generating my FINAL code because of missing daily report receipts.",
         "evidence": "https://github.com/Kon-6/CS110-FinalDevelopmentRoad/commit/315c0f703458c8d8b7adf69887782c5737b47605",
+        "tasks": [
+          {
+            "title": "Build:Player movement, interactions, scares, save system, escape",
+            "due": "2026-12-08T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+            "due": "2026-12-14T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+            "due": "2026-12-17T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Confirm approved public-release platform for Clocked Out",
+            "due": "2026-12-01T23:00",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-03",
+        "revision": 1,
+        "worked": "I added furniture to the restaurant and improved the lighting to make the environment feel more like a horror game. I also created a C# script that makes the ceiling lights flicker.",
+        "next": "Continue expanding the restaurant and adding interactive doors and sound effects.",
+        "blocker": "",
+        "evidence": "GitHub commit ed818db — LightFlicker.cs",
+        "tasks": [
+          {
+            "title": "Build:Player movement, interactions, scares, save system, escape",
+            "due": "2026-12-08T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+            "due": "2026-12-14T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+            "due": "2026-12-17T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Confirm approved public-release platform for Clocked Out",
+            "due": "2026-12-01T23:00",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "revision": 1,
+        "worked": "I worked on planning the storyline and gameplay progression for Clocked Out. I planned for the player to wake up in the employee break room and search for the exit key in the manager’s office.",
+        "next": "Continue improving monster navigation and developing the kitchen environment.",
+        "blocker": "",
+        "evidence": "GitHub commit 97f266d — ShadowMovement.cs",
+        "tasks": [
+          {
+            "title": "Build:Player movement, interactions, scares, save system, escape",
+            "due": "2026-12-08T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+            "due": "2026-12-14T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+            "due": "2026-12-17T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Confirm approved public-release platform for Clocked Out",
+            "due": "2026-12-01T23:00",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "revision": 1,
+        "worked": "I worked on improving the monster's movement and pathfinding. I updated the C# script to use Unity's NavMesh to detect obstacles between the monster and the player.",
+        "next": "Work on adding the monster, chase mechanics and horror elements.",
+        "blocker": "",
+        "evidence": "GitHub commit 97f266d — ShadowMovement.cs",
+        "tasks": [
+          {
+            "title": "Build:Player movement, interactions, scares, save system, escape",
+            "due": "2026-12-08T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Test:Gameplay, saves, automated tests, performance, 3 playtesters",
+            "due": "2026-12-14T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Deliver:Source, approved public build, HTML page, release notes, evidence",
+            "due": "2026-12-17T23:30",
+            "done": false,
+            "result": ""
+          },
+          {
+            "title": "Confirm approved public-release platform for Clocked Out",
+            "due": "2026-12-01T23:00",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-15",
+        "revision": 1,
+        "worked": "I worked on developing the employee break room and planning the opening sequence of the game. I also used AI assistance to create a short promotional trailer for Clocked Out.",
+        "next": "Finish the main menu, test gameplay and prepare the browser build for release.",
+        "blocker": "",
+        "evidence": "Clocked_Out_Trailer.mp4",
         "tasks": [
           {
             "title": "Build:Player movement, interactions, scares, save system, escape",
